@@ -1,0 +1,8 @@
+regime,buyer_type,band_lower_gbp,band_upper_gbp,rate_pct,notes
+England & NI SDLT,standard_main_residence,0,125000,0,Zero-rate threshold
+England & NI SDLT,standard_main_residence,125001,250000,2,Portion above 125000 up to 250000
+England & NI SDLT,standard_main_residence,250001,925000,5,Portion above 250000 up to 925000
+England & NI SDLT,standard_main_residence,925001,1500000,10,Portion above 925000 up to 1500000
+England & NI SDLT,standard_main_residence,1500001,,12,Portion above 1500000
+England & NI SDLT,first_time_buyer_up_to_500k,0,300000,0,First-time buyer relief applies on purchases up to 500000
+England & NI SDLT,first_time_buyer_up_to_500k,300001,500000,5,Portion above 300000 up to 500000 (over 500000 uses standard bands)
